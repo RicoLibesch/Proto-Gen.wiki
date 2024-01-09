@@ -102,4 +102,54 @@ When working on new features or bug fixes, please create a dedicated branch usin
 
 # CI Pipeline
 
-ToDo
+## Stages
+
+### Test
+
+#### `test-app-node`
+
+- **Description:** This job uses the `node:alpine` Docker image, switches to the backend directory and performs the installation of dependencies and the execution of tests for the Node.js application.
+
+#### `doc-app-node`
+
+- **Description:** Similar to `test-app-node`, but with the aim of generating the documentation by calling `npm run doc` in the backend directory.
+
+#### `lint-app-node`
+
+- **Description:** A temporarily commented out line intended for linting the Node.js application. The implementation is currently disabled.
+
+#### `test-app-next`
+
+- **Description:** This job also uses the `node:alpine` Docker image and runs tests for the Next.js application.
+
+#### `doc-app-next`
+
+- **Description:** Generates the documentation for the Next.js application, similar to `doc-app-node`.
+
+#### `lint-app-next`
+
+- **Description:** Performs the linting for the Next.js application.
+
+### Build
+
+#### `build-image-backend`
+
+- Description:\*\* This job uses the `gcr.io/kaniko-project/executor:v1.14.0-debug` Docker image to build the backend image. It requires the prior execution of the test and documentation jobs.
+
+#### `build-image-db`
+
+- **Description:** Similar to `build-image-backend`, but for the database image.
+
+#### `build-image-frontend`
+
+- **Description:** Similar to `build-image-backend`, but for the frontend image. Requires prior execution of test and documentation jobs for the frontend.
+
+### Deploy
+
+#### `deploy-stack-dev`
+
+- Description:\*\* This job is responsible for deployment in the development environment. It requires the prior execution of the build jobs for backend, database and frontend. The job executes SSH commands to update and restart the application on a development server.
+
+### Important notes
+
+Before contributing to the CI/CD pipeline, please read the guideline above for more information.
