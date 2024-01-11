@@ -17,7 +17,7 @@ The backend runs in a Docker container, check out the [Contribution Guide](https
 ## Folder structure
 
 ```
-  ├───📂dist               Contains the compiled JavaScript files after the build process.
+├───📂dist               Contains the compiled JavaScript files after the build process.
 ├───📂src                Contains the source code for the backend.
 │   ├───📂config         Contains configuration files for the application (e.g. database or email configuration).
 │   ├───📂controllers    Contains the logic to process requests and send responses.
