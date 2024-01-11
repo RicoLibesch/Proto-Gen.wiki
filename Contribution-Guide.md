@@ -1,3 +1,5 @@
+This sentence introduces the contribution guide
+
 [[_TOC_]]
 
 # Prerequisites
