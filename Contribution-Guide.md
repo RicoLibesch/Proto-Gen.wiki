@@ -1,4 +1,4 @@
-This sentence introduces the contribution guide
+This sentence introduces the contribution guide.
 
 [[_TOC_]]
 
