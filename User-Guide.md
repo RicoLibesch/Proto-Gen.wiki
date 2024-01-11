@@ -1,10 +1,10 @@
 [[_TOC_]]
 
-# 0. Introduction
+# 0 Introduction
 
 The Protogen protocol generator is a software application that provides a variety of functions to simplify the protocol creation process. These instructions provide step-by-step instructions for installing and using the software.
 
-# 1. Guest
+# 1 Guest
 
 ## 1.1 Protocol Overview
 
@@ -12,13 +12,13 @@ The Protogen protocol generator is a software application that provides a variet
 
 ## 1.3 Join Protocol
 
-# 2. Scribe
+# 2 Scribe
 
 ## 2.1 Attendance List
 
 ## 2.2 Create Protocol
 
-# 3. Admin
+# 3 Admin
 
 ## 3.1 Admin Panel
 
