@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Prerequisites
 
 Before you start contributing, ensure the following prerequisites are met:
