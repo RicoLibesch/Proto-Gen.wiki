@@ -125,8 +125,25 @@ To customize the imprint and privacy policy, follow these steps:
 
 ### 3.1.6 Additional Settings
 
+![image](uploads/01d890e0512f66a309a8dc1f9c6afb7e/image.png)
+
 #### 3.1.6.1 Download All Protocols as JSON
+To download the protocols, simply press the Download button. You will receive a protocols.json file.
 
 #### 3.1.6.2 Footer Content
+In the Footer Content, you can enter the name of the website (2), which will then be displayed on the left side of the footer (2).
+
+Furthermore, you can link your social media channels.
+
+1. Enter the links to your social media channels in the designated fields.
+2. Confirm with the Save button.
+3. The social media channels will be displayed as icons in the bottom right of the footer (3).
+4. Under point (4), you can enter a link to the online meeting room of your choice.
+5. Press the `Speichern` button (7) to **save the social media settings**.
 
 #### 3.1.6.3 Categories in the Attendance List
+1. Click on the `+` symbol (6).
+2. Enter the full name of the role in the text field.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+4. Subsequently, use the drag-and-drop function to move the order of roles.
+5. Press the `Speichern` button (8) to **save the attendance list**.
