@@ -59,12 +59,33 @@ To create a **new protocol**, you need to follow the steps below:
 5. To **save the protocol**, click on the `Fertigstellen` button.
 
 # 3 Administration
+This section is intended for the administrators of the protocol generator.
 
 ## 3.1 Admin Panel
+The admin panel allows to manage various settings, such as the displayed logo, the protocol templates, the recipients of the protocols via e-mail, management of the roles, the area for legal matters, the content of the footer and the categories in the attendance list.
 
 ### 3.1.1 Edit Logo
+![image](uploads/0e2a9a4a79fa33d28748dff1bf24164b/image.png)
+
+1. Click on **Wähle eine Datei** (1).
+2. A window will then open in which you can **select a \*.png file** of your choice. Select the **file** and **click on the `Open` button**. 
+3. To upload the logo, click on the `Hochladen` button (2).
 
 ### 3.1.2 Protocol Template
+![image](uploads/b6ed0fbe8fcc0bcc6948e19f75d8f760/image.png)
+
+#### 3.1.2.1 Create Template
+1. Press the `+` button (3).
+2. Enter the **name for your template**.
+3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+4. Click on **your template** in the protocol template list (2) to **select** it.
+5. Fill it out using Markdown in the left window (4).
+6. Press the `Speichern` button (6) to save the template.
+
+#### 3.1.2.2 Update Template
+1. Click on **the template** (2) you want to **edit**.
+2. **Edit the content** of the template in the **left window** (4).
+3. Press the `Speichern` button (6) to **save the template**.
 
 ### 3.1.3 Email Receiver
 
