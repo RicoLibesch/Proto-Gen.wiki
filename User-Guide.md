@@ -90,23 +90,39 @@ This section covers the creation and editing of protocol templates.
 2. **Edit the content** of the template in the **left window** (4).
 3. Press the `Speichern` button (6) to **save the template**.
 
-### 3.1.3 Email Receiver
+### 3.1.3 E-Mail Receiver
+In the E-Mail section, you can edit the E-Mail list and the content of the E-Mail sent to recipients after a new protocol is created.
 
-#### 3.1.3.1 Email List
+![image](uploads/3cfdfd3deae6406b571553b897da9bc5/image.png)
 
-#### 3.1.3.2 Email Subject and Body
+:warning: To enable this feature, you must place a :white_check_mark: under (3).
 
-#### 3.1.3.4 List of Available Variables
+#### 3.1.3.1 E-Mail List
+To add a new recipient, follow these steps:
+
+1. Click on the `+` symbol under "E-Mail Liste".
+2. Enter the full e-mail of the receiver in the text field.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+4. Press the `Speichern` button (7) to **save the changes**.
+
+#### 3.1.3.2 E-Mail Subject and Body
+To change the email subject and body, follow these steps:
+
+1. Passe deinen Betreff (4) unter der Verwendung der Variablen an.
+2. Passe den Inhalt (5) unter der Verwendung der Variablen an.
+3. Press the `Speichern` button (7) to **save the changes**.
+
+#### 3.1.3.3 List of Available Variables
 ```
-type - Typ des Protokolls
-date - Datum an dem das Protokoll geschriebne wurde 
-begin - Eröffnungszeit
-end - Endzeitpunkt
-link - Link zur ansicht
-content - Inhalt
-attendees - Anwesenheitsliste
+type - Protocol type
+date - Date when the protocol was written
+begin - Opening time
+end - End time
+link - Link to view
+content - Content
+attendees - Attendance list
 
-Verwendung:
+Usage:
 {{ variable }}
 ```
 
