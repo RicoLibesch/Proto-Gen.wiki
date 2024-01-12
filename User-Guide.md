@@ -72,6 +72,9 @@ The admin panel allows to manage various settings, such as the displayed logo, t
 3. To upload the logo, click on the `Hochladen` button (2).
 
 ### 3.1.2 Protocol Template
+
+This section covers the creation and editing of protocol templates.
+
 ![image](uploads/b6ed0fbe8fcc0bcc6948e19f75d8f760/image.png)
 
 #### 3.1.2.1 Create Template
@@ -79,8 +82,8 @@ The admin panel allows to manage various settings, such as the displayed logo, t
 2. Enter the **name for your template**.
 3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Click on **your template** in the protocol template list (2) to **select** it.
-5. Fill it out using Markdown in the left window (4).
-6. Press the `Speichern` button (6) to save the template.
+5. Fill it out using Markdown in the **left window** (4).
+6. Press the `Speichern` button (6) to **save the template**.
 
 #### 3.1.2.2 Update Template
 1. Click on **the template** (2) you want to **edit**.
@@ -94,10 +97,31 @@ The admin panel allows to manage various settings, such as the displayed logo, t
 #### 3.1.3.2 Email Subject and Body
 
 #### 3.1.3.4 List of Available Variables
+```
+type - Typ des Protokolls
+date - Datum an dem das Protokoll geschriebne wurde 
+begin - Eröffnungszeit
+end - Endzeitpunkt
+link - Link zur ansicht
+content - Inhalt
+attendees - Anwesenheitsliste
+
+Verwendung:
+{{ variable }}
+```
 
 ### 3.1.4 Permission Management
 
 ### 3.1.5 Legal
+In the "Legal" tab, there is the option to customize the content for the imprint (impressum) and privacy policy. The subpages are also compatible with Markdown.
+
+![image](uploads/a5c8fe7d1d28fd74d83cc9f46bd4521f/image.png)
+
+To customize the imprint and privacy policy, follow these steps:
+
+1. Edit the imprint and privacy policy in the left windows (1) (3) respectively.
+2. The texts will be displayed in Markdown in the right windows (2).
+3. Press the `Speichern` button to update the imprint and privacy policy.
 
 ### 3.1.6 Additional Settings
 
