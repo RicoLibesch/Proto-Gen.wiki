@@ -24,7 +24,7 @@ In the **protocol view**, an **attendance list** and the **corresponding protoco
 - **Timeframe** during which the protocol was drafted. (2)
 - **Attendees** in the **respective session** along with **their roles**. (3)
 - Displays the **written protocol**. (4)
-- Below the `Download as PDF` button, there is an option to **download the protocol** along with the attendance list in PDF format. (5)
+- Below the `Download as PDF` button, there is an option to **download the protocol** along with the **attendance list** in PDF format. (5)
 - Ability to **navigate between** the `previous` and `next` **protocols**. (6)
 
 ## 1.3 Join Protocol
