@@ -5,12 +5,28 @@
 The Protogen protocol generator is a software application that provides a variety of functions to simplify the protocol creation process. These instructions provide step-by-step instructions for installing and using the software.
 
 # 1 Guest
+This section is for users who just want to view the protocols.
 
 ## 1.1 Protocol Overview
+`[Screenshot_Placeholder](Displays the overview page of all protocols)`
+
+The protocol overview is designed to display protocols. It indicates the type of protocol and the topics discussed in each session. By clicking on the grid panel, you can access the respective protocol.
 
 ## 1.2 Protocol View
+In the protocol view, an attendance list and the corresponding protocol are displayed.
+
+`[Screenshot_Placeholder](Displays items described below.)`
+
+1. Type of protocol
+2. Timeframe during which the protocol was drafted.
+3. Attendees in the respective session along with their roles.
+4. Displays the written protocol.
+5. Below the `Download as PDF` button, there is an option to download the protocol along with the attendance list in PDF format.
+6. Ability to navigate between the `previous` and `next` protocols.
 
 ## 1.3 Join Protocol
+
+`TODO`
 
 # 2 Scribe
 
