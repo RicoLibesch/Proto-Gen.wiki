@@ -44,7 +44,7 @@ To manually add a new participant, please follow these steps:
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Subsequently, use the drag-and-drop function to **move the participant** into the **respective role**.
 
-> **Information:** :information_source:️ Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
+> :information_source:️ **Information:** Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
 
 ## 2.2 Create Protocol
 
@@ -102,7 +102,7 @@ In the E-Mail section, you can edit the E-Mail list and the content of the E-Mai
 
 ![image](uploads/3cfdfd3deae6406b571553b897da9bc5/image.png)
 
-> **Important:** :warning: To enable this feature, you must place a :white_check_mark: under (3).
+> :warning: **Important:** To enable this feature, you must place a :white_check_mark: under (3).
 
 #### 3.1.3.1 E-Mail List
 
@@ -149,7 +149,7 @@ To designate new administrators or scribes, follow these steps:
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Press the "Save" button **under the designated roles**.
 
-> **Important:** :warning:️ If you have entered **multiple roles**, you **need to save under each respective role**. Saving under one role is **not sufficient**.
+> :warning:️ **Important:** If you have entered **multiple roles**, you **need to save under each respective role**. Saving under one role is **not sufficient**.
 
 ### 3.1.5 Legal
 
