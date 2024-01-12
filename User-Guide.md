@@ -37,7 +37,7 @@ This section is relevant for the **scribe**. It explains the functionality of th
 
 ## 2.1 Attendance List
 
-To manually add a new participant, please follow these steps:
+To manually add a new participant:
 
 1. Click on the `+` symbol under "Ausstehend".
 2. Enter the **full name of the participant** in the text field.
@@ -48,7 +48,7 @@ To manually add a new participant, please follow these steps:
 
 ## 2.2 Create Protocol
 
-To create a **new protocol**, you need to follow the steps below:
+To create a **new protocol**:
 
 :warning:️ `[Screenshot_Placeholder](Displays all components on the protocol creation page.)`
 
@@ -83,6 +83,8 @@ This section covers the creation and editing of protocol templates.
 
 #### 3.1.2.1 Create Template
 
+To create a new protocol template:
+
 1. Press the `+` symbol (3).
 2. Enter the **name for your template**.
 3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
@@ -91,6 +93,8 @@ This section covers the creation and editing of protocol templates.
 6. Press the `Speichern` button (6) to **save the template**.
 
 #### 3.1.2.2 Update Template
+
+To update a protocol template:
 
 1. Click on **the template** (2) you want to **edit**.
 2. **Edit the content** of the template in the **left window** (4).
@@ -106,7 +110,7 @@ In the E-Mail section, you can edit the E-Mail list and the content of the E-Mai
 
 #### 3.1.3.1 E-Mail List
 
-To add a new recipient, follow these steps:
+To add a new recipient:
 
 1. Click on the `+` symbol under "E-Mail Liste".
 2. Enter the full e-mail of the receiver in the text field.
@@ -115,7 +119,7 @@ To add a new recipient, follow these steps:
 
 #### 3.1.3.2 E-Mail Subject and Body
 
-To change the email subject and body, follow these steps:
+To change the email subject and body:
 
 1. Passe deinen Betreff (4) unter der Verwendung der Variablen an.
 2. Passe den Inhalt (5) unter der Verwendung der Variablen an.
@@ -142,7 +146,7 @@ Usage:
 
 In the Permissions section, you can designate administrators and scribes. Administrators have full access to the Admin Panel, while scribes have the ability to write protocols using their accounts.
 
-To designate new administrators or scribes, follow these steps:
+To designate new administrators or scribes:
 
 1. Press the `+` symbol in the **respective section**.
 2. Enter the **user identifier**.
@@ -157,7 +161,7 @@ In the "Legal" tab, there is the option to customize the content for the imprint
 
 ![image](uploads/a5c8fe7d1d28fd74d83cc9f46bd4521f/image.png)
 
-To customize the **imprint** and **privacy policy**, follow these steps:
+To customize the **imprint** and **privacy policy**:
 
 1. Edit the **imprint** and **privacy policy** in the left windows (1) (3) respectively.
 2. The texts **will be displayed** in Markdown in the right windows (2).
