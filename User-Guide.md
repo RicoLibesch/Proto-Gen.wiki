@@ -44,7 +44,7 @@ To manually add a new participant, please follow these steps:
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Subsequently, use the drag-and-drop function to move the participant into the respective role.
 
-ℹ️ How roles in the attendance list can be adjusted is covered in section 3.1.6.3.
+ℹ️ How roles in the attendance list can be adjusted is covered in the Admin section 3.1.6.3.
 
 ## 2.2 Create Protocol
 
