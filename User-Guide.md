@@ -44,7 +44,7 @@ To manually add a new participant, please follow these steps:
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Subsequently, use the drag-and-drop function to move the participant into the respective role.
 
-ℹ️ How roles in the attendance list can be adjusted is covered in the Admin section 3.1.6.3.
+ℹ️ Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
 
 ## 2.2 Create Protocol
 
@@ -58,7 +58,7 @@ To create a **new protocol**, you need to follow the steps below:
 4. Under point :seven: in the illustration, you can **adjust the size** of the editor as required.
 5. To **save the protocol**, click on the `Fertigstellen` button.
 
-# 3 Admin
+# 3 Administration
 
 ## 3.1 Admin Panel
 
