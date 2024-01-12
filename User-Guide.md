@@ -2,7 +2,7 @@
 
 # 0 Introduction
 
-The Protogen **protocol generator** is a software application that provides a variety of functions to simplify the protocol creation process. These instructions provide step-by-step instructions for installing and using the software.
+The Protogen **protocol generator** is a software application that offers a variety of functions to simplify the protocol creation process. These instructions provide step-by-step instructions for using and setting up the software.
 
 # 1 Guest
 
@@ -20,12 +20,12 @@ In the **protocol view**, an **attendance list** and the **corresponding protoco
 
 :warning:️ `[Screenshot_Placeholder](Displays items described below.)`
 
-1. Type of protocol
-2. Timeframe during which the protocol was drafted.
-3. Attendees in the respective session along with their roles.
-4. Displays the written protocol.
-5. Below the `Download as PDF` button, there is an option to download the protocol along with the attendance list in PDF format.
-6. Ability to navigate between the `previous` and `next` protocols.
+- **Type of protocol** (1)
+- **Timeframe** during which the protocol was drafted. (2)
+- **Attendees** in the **respective session** along with **their roles**. (3)
+- Displays the **written protocol**. (4)
+- Below the `Download as PDF` button, there is an option to **download the protocol** along with the attendance list in PDF format. (5)
+- Ability to **navigate between** the `previous` and `next` **protocols**. (6)
 
 ## 1.3 Join Protocol
 
@@ -33,16 +33,16 @@ In the **protocol view**, an **attendance list** and the **corresponding protoco
 
 # 2 Scribe
 
-This section is relevant for the scribe. It explains the functionality of the attendance list and the Markdown editor used for composing the protocol. To use Markdown effectively, it is recommended to familiarize yourself with the following Markdown guide: Markdown Guide Cheat Sheet.
+This section is relevant for the **scribe**. It explains the functionality of the **attendance list** and the **Markdown editor** used for composing the protocol. To use Markdown effectively, it is **recommended** to familiarize yourself with the following Markdown guide: Markdown Guide Cheat Sheet.
 
 ## 2.1 Attendance List
 
 To manually add a new participant, please follow these steps:
 
 1. Click on the `+` symbol under "Ausstehend".
-2. Enter the full name of the participant in the text field.
+2. Enter the **full name of the participant** in the text field.
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
-4. Subsequently, use the drag-and-drop function to move the participant into the respective role.
+4. Subsequently, use the drag-and-drop function to **move the participant** into the **respective role**.
 
 :information_source:️ Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
 
@@ -52,10 +52,11 @@ To create a **new protocol**, you need to follow the steps below:
 
 :warning:️ `[Screenshot_Placeholder](Displays all components on the protocol creation page.)`
 
-1. Select the correct **protocol type** :one:.
-2. The **protocol is written** on the left side :five: and displayed in Markdown on the right side :six:.
-3. Under point :four: in the illustration there is a **toolbar** with which you can insert **Markdown components** into the protocol.
-4. Under point :seven: in the illustration, you can **adjust the size** of the editor as required.
+1. Select the correct **protocol type** (1).
+2. The **protocol is written** on the left side (5) and displayed in Markdown on the right side (6).
+3. Under point (4) in the illustration there is a **toolbar** with which you can insert **Markdown components** into the protocol.
+4. Under point (7)
+ in the illustration, you can **adjust the size** of the editor as required.
 5. To **save the protocol**, click on the `Fertigstellen` button.
 
 # 3 Administration
