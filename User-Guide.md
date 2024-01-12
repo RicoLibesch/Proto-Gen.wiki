@@ -37,12 +37,12 @@ This section is relevant for the **scribe**. It explains the functionality of th
 
 ## 2.1 Attendance List
 
-To manually add a new participant:
+To manually add a new attendee:
 
 1. Click on the `+` symbol under "Ausstehend".
-2. Enter the **full name of the participant** in the text field.
+2. Enter the **full name of the attendee** in the text field.
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
-4. Subsequently, use the drag-and-drop function to **move the participant** into the **respective role**.
+4. Subsequently, use the drag-and-drop function to **move the attendee** into the **respective role**.
 
 > :information_source:️ **Information:** Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
 
