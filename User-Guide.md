@@ -78,7 +78,7 @@ This section covers the creation and editing of protocol templates.
 ![image](uploads/b6ed0fbe8fcc0bcc6948e19f75d8f760/image.png)
 
 #### 3.1.2.1 Create Template
-1. Press the `+` button (3).
+1. Press the `+` symbol (3).
 2. Enter the **name for your template**.
 3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Click on **your template** in the protocol template list (2) to **select** it.
@@ -111,16 +111,28 @@ Verwendung:
 ```
 
 ### 3.1.4 Permission Management
+⚠️ `[Screenshot_Placeholder](Shows the permission management section)`
+
+In the Permissions section, you can designate administrators and scribes. Administrators have full access to the Admin Panel, while scribes have the ability to write protocols using their accounts.
+
+To designate new administrators or scribes, follow these steps:
+
+1. Press the `+` symbol in the **respective section**.
+2. Enter the **user identifier**.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+4. Press the "Save" button **under the designated roles**.
+
+⚠️ If you have entered **multiple roles**, you **need to save under each respective role**. Saving under one role is **not sufficient**.
 
 ### 3.1.5 Legal
 In the "Legal" tab, there is the option to customize the content for the imprint (impressum) and privacy policy. The subpages are also compatible with Markdown.
 
 ![image](uploads/a5c8fe7d1d28fd74d83cc9f46bd4521f/image.png)
 
-To customize the imprint and privacy policy, follow these steps:
+To customize the **imprint** and **privacy policy**, follow these steps:
 
-1. Edit the imprint and privacy policy in the left windows (1) (3) respectively.
-2. The texts will be displayed in Markdown in the right windows (2).
+1. Edit the **imprint** and **privacy policy** in the left windows (1) (3) respectively.
+2. The texts **will be displayed** in Markdown in the right windows (2).
 3. Press the `Speichern` button to update the imprint and privacy policy.
 
 ### 3.1.6 Additional Settings
@@ -128,22 +140,21 @@ To customize the imprint and privacy policy, follow these steps:
 ![image](uploads/01d890e0512f66a309a8dc1f9c6afb7e/image.png)
 
 #### 3.1.6.1 Download All Protocols as JSON
-To download the protocols, simply press the Download button. You will receive a protocols.json file.
+To **download the protocols**, simply press the `Download` button. You will receive a **protocols.json file**.
 
 #### 3.1.6.2 Footer Content
 In the Footer Content, you can enter the name of the website (2), which will then be displayed on the left side of the footer (2).
 
 Furthermore, you can link your social media channels.
 
-1. Enter the links to your social media channels in the designated fields.
-2. Confirm with the Save button.
-3. The social media channels will be displayed as icons in the bottom right of the footer (3).
-4. Under point (4), you can enter a link to the online meeting room of your choice.
-5. Press the `Speichern` button (7) to **save the social media settings**.
+1. Enter the **links to your social media channels** in the designated fields.
+2. The social media channels will be displayed as icons in the bottom right of the footer (3).
+3. Under point (4), you can enter a link to the online meeting room of your choice.
+4. Press the `Speichern` button (7) to **save the social media settings**.
 
 #### 3.1.6.3 Categories in the Attendance List
 1. Click on the `+` symbol (6).
-2. Enter the full name of the role in the text field.
+2. Enter the **full name** of the **role** in the text field.
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
-4. Subsequently, use the drag-and-drop function to move the order of roles.
+4. Subsequently, use the drag-and-drop function to **move the order of roles**.
 5. Press the `Speichern` button (8) to **save the attendance list**.
