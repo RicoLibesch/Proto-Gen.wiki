@@ -10,7 +10,7 @@ This section is for users who want to **view the protocols**.
 
 ## 1.1 Protocol Overview
 
-⚠️ `[Screenshot_Placeholder](Displays the overview page of all protocols)`
+:warning:️ `[Screenshot_Placeholder] (Displays the overview page of all protocols)`
 
 The protocol overview is designed to **display protocols**. It indicates the **type of protocol** and the **topics** discussed in each session. By clicking on the **grid panel**, you can access the respective protocol.
 
@@ -18,7 +18,7 @@ The protocol overview is designed to **display protocols**. It indicates the **t
 
 In the **protocol view**, an **attendance list** and the **corresponding protocol** are displayed.
 
-⚠️ `[Screenshot_Placeholder](Displays items described below.)`
+:warning:️ `[Screenshot_Placeholder](Displays items described below.)`
 
 1. Type of protocol
 2. Timeframe during which the protocol was drafted.
@@ -29,7 +29,7 @@ In the **protocol view**, an **attendance list** and the **corresponding protoco
 
 ## 1.3 Join Protocol
 
-⚠️ `TODO`
+:warning:️ `TODO`
 
 # 2 Scribe
 
@@ -44,13 +44,13 @@ To manually add a new participant, please follow these steps:
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Subsequently, use the drag-and-drop function to move the participant into the respective role.
 
-ℹ️ Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
+:information_source:️ Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
 
 ## 2.2 Create Protocol
 
 To create a **new protocol**, you need to follow the steps below:
 
-⚠️ `[Screenshot_Placeholder](Displays all components on the protocol creation page.)`
+:warning:️ `[Screenshot_Placeholder](Displays all components on the protocol creation page.)`
 
 1. Select the correct **protocol type** :one:.
 2. The **protocol is written** on the left side :five: and displayed in Markdown on the right side :six:.
@@ -59,16 +59,19 @@ To create a **new protocol**, you need to follow the steps below:
 5. To **save the protocol**, click on the `Fertigstellen` button.
 
 # 3 Administration
+
 This section is intended for the administrators of the protocol generator.
 
 ## 3.1 Admin Panel
+
 The admin panel allows to manage various settings, such as the displayed logo, the protocol templates, the recipients of the protocols via e-mail, management of the roles, the area for legal matters, the content of the footer and the categories in the attendance list.
 
 ### 3.1.1 Edit Logo
+
 ![image](uploads/0e2a9a4a79fa33d28748dff1bf24164b/image.png)
 
 1. Click on **Wähle eine Datei** (1).
-2. A window will then open in which you can **select a \*.png file** of your choice. Select the **file** and **click on the `Open` button**. 
+2. A window will then open in which you can **select a \*.png file** of your choice. Select the **file** and **click on the `Open` button**.
 3. To upload the logo, click on the `Hochladen` button (2).
 
 ### 3.1.2 Protocol Template
@@ -78,6 +81,7 @@ This section covers the creation and editing of protocol templates.
 ![image](uploads/b6ed0fbe8fcc0bcc6948e19f75d8f760/image.png)
 
 #### 3.1.2.1 Create Template
+
 1. Press the `+` symbol (3).
 2. Enter the **name for your template**.
 3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
@@ -86,11 +90,13 @@ This section covers the creation and editing of protocol templates.
 6. Press the `Speichern` button (6) to **save the template**.
 
 #### 3.1.2.2 Update Template
+
 1. Click on **the template** (2) you want to **edit**.
 2. **Edit the content** of the template in the **left window** (4).
 3. Press the `Speichern` button (6) to **save the template**.
 
 ### 3.1.3 E-Mail Receiver
+
 In the E-Mail section, you can edit the E-Mail list and the content of the E-Mail sent to recipients after a new protocol is created.
 
 ![image](uploads/3cfdfd3deae6406b571553b897da9bc5/image.png)
@@ -98,6 +104,7 @@ In the E-Mail section, you can edit the E-Mail list and the content of the E-Mai
 :warning: To enable this feature, you must place a :white_check_mark: under (3).
 
 #### 3.1.3.1 E-Mail List
+
 To add a new recipient, follow these steps:
 
 1. Click on the `+` symbol under "E-Mail Liste".
@@ -106,6 +113,7 @@ To add a new recipient, follow these steps:
 4. Press the `Speichern` button (7) to **save the changes**.
 
 #### 3.1.3.2 E-Mail Subject and Body
+
 To change the email subject and body, follow these steps:
 
 1. Passe deinen Betreff (4) unter der Verwendung der Variablen an.
@@ -113,6 +121,7 @@ To change the email subject and body, follow these steps:
 3. Press the `Speichern` button (7) to **save the changes**.
 
 #### 3.1.3.3 List of Available Variables
+
 ```
 type - Protocol type
 date - Date when the protocol was written
@@ -127,7 +136,8 @@ Usage:
 ```
 
 ### 3.1.4 Permission Management
-⚠️ `[Screenshot_Placeholder](Shows the permission management section)`
+
+:warning:️ `[Screenshot_Placeholder](Shows the permission management section)`
 
 In the Permissions section, you can designate administrators and scribes. Administrators have full access to the Admin Panel, while scribes have the ability to write protocols using their accounts.
 
@@ -138,9 +148,10 @@ To designate new administrators or scribes, follow these steps:
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Press the "Save" button **under the designated roles**.
 
-⚠️ If you have entered **multiple roles**, you **need to save under each respective role**. Saving under one role is **not sufficient**.
+:warning:️ If you have entered **multiple roles**, you **need to save under each respective role**. Saving under one role is **not sufficient**.
 
 ### 3.1.5 Legal
+
 In the "Legal" tab, there is the option to customize the content for the imprint (impressum) and privacy policy. The subpages are also compatible with Markdown.
 
 ![image](uploads/a5c8fe7d1d28fd74d83cc9f46bd4521f/image.png)
@@ -156,9 +167,11 @@ To customize the **imprint** and **privacy policy**, follow these steps:
 ![image](uploads/01d890e0512f66a309a8dc1f9c6afb7e/image.png)
 
 #### 3.1.6.1 Download All Protocols as JSON
+
 To **download the protocols**, simply press the `Download` button. You will receive a **protocols.json file**.
 
 #### 3.1.6.2 Footer Content
+
 In the Footer Content, you can enter the name of the website (2), which will then be displayed on the left side of the footer (2).
 
 Furthermore, you can link your social media channels.
@@ -169,6 +182,7 @@ Furthermore, you can link your social media channels.
 4. Press the `Speichern` button (7) to **save the social media settings**.
 
 #### 3.1.6.3 Categories in the Attendance List
+
 1. Click on the `+` symbol (6).
 2. Enter the **full name** of the **role** in the text field.
 3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
