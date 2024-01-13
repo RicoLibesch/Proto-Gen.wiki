@@ -65,7 +65,7 @@ The database is a PostgreSQL database, running in a Docker container and stores 
 
 ## ER Diagram
 
-![image](https://git.thm.de/jayt30/proto-gen/-/wikis/uploads/6199e06d8d715a8e5c806bd95bce4f25/image.png)  
+![image](uploads/b10a3dd50ee85ac80e9a062f71d25778/image.png) 
 
 ## Entities
 
