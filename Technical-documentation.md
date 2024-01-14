@@ -1,4 +1,74 @@
 # Frontend
+## Technologies and programming languages used
+The frontend uses NextJs, which is a modern React Framework. It can be easily configured to also use TypeScript and TailwindCSS. TypeScript enables us to write type safe JavaScript and TailwindCSS is a lightweight CSS library that makes it easy to write reusable and efficient stylings.
+
+The frontend runs in a Docker container, check out the [Contribution Guide](https://git.thm.de/jayt30/proto-gen/-/wikis/Contribution-Guide) for further reference.
+
+## Folder structure
+```
+├── 📂components		- contains reusable components
+│   ├── 📜AdminHeader.tsx	
+│   ├── 📜Attendance.tsx	
+│   ├── 📜ProtocolContainer.tsx
+│   ├── 📜Protocol.ts
+│   ├── 📜SocialLinks.tsx
+│   ├── 📜StringList.tsx
+│   └── 📜UserIcon.tsx
+├── 📂pages			- contains every page on the website the corresponding route to the page is always /{foldername}/../index.tsx -> /foldername/../
+│   ├── 📂admin		        - contains sub pages for the admin panel
+│   │   ├── 📂email
+│   │   ├── 📂legals
+│   │   ├── 📂logo
+│   │   ├── 📂others
+│   │   ├── 📂roles
+│   │   ├── 📂template
+│   │   └── 📂index.tsx
+│   ├── 📂datenschutz
+│   ├── 📂enter
+│   ├── 📂impressum
+│   ├── 📂login
+│   ├── 📂new
+│   ├── 📂protocols
+│   ├── 📜_app.tsx
+│   ├── 📜_document.tsx
+│   ├── 📜_error.tsx
+│   ├── 📜Footer.tsx
+│   ├── 📜Header.tsx
+│   ├── 📜index.tsx
+│   └── 📜Layout.tsx
+├── 📂public			- public resources that are served by the frontend, like the logo
+├── 📂styles			- global stylings .css
+├── 📂utils			- utils that are used all over the app, like API.ts for backend communication
+├── 📜Dockerfile
+├── 📜next.config.js
+├── 📜next-env.d.ts
+├── 📜package.json
+├── 📜package-lock.json
+├── 📜postcss.config.js
+├── 📜tailwind.config.ts	- contains custom defined tailwind variables like our color pallet
+└── 📜tsconfig.json
+
+```
+## Libraries
+
+| Name | Function |
+|------|----------|
+| [zustand](https://www.npmjs.com/package/zustand) | Used as a state management library |
+| [react-toastify](https://www.npmjs.com/package/react-toastify) | Used to display toast messages whenever the user interacts with the app and needs feedback |
+| [react-markdown](https://www.npmjs.com/package/react-markdown) | Used to render a markdown string as html |
+| [jsPDF](https://www.npmjs.com/package/jspdf) | Used to render Markdown as a PDF |
+| [@mui/icons-material](https://www.npmjs.com/package/@mui/icons-material) | Library for React material icons. Used to Display material icons all over the app |
+| [react-codemirror](https://www.npmjs.com/package/react-codemirror) | react wrapper for codemirror. Is used as a HTML editor for the mail templates. |
+| [react-md-editor](https://www.npmjs.com/package/react-md-editor) | react library for a full on WYSIWYG Markdown editor. Used for writing the protocol |## Scripts
+
+## Scripts
+
+| Name | Function |
+|------|----------|
+| build | Compiles the React Components and creates a Build that can be served with the start command |
+| start | Starts the latest build |
+| dev | Starts the application in development mode |
+| lint | Lints the entire project |
 
 # Backend
 
@@ -35,6 +105,7 @@ The backend runs in a Docker container, check out the [Contribution Guide](https
 ```
 
 ## Libraries
+
 | Name | Function |
 |------|----------|
 | [activedirectory2](https://www.npmjs.com/package/activedirectory2) | Used to authenticate users using their THM credentials |
@@ -49,6 +120,7 @@ The backend runs in a Docker container, check out the [Contribution Guide](https
 | [typedoc](https://www.npmjs.com/package/typedoc) | Used to generate a documentation for the source code |
 
 ## Scripts
+
 | Name | Function |
 |------|----------|
 | build | Compiles the TypeScript source files to JavaScript files in the `dist` folder |
@@ -65,7 +137,7 @@ The database is a PostgreSQL database, running in a Docker container and stores 
 
 ## ER Diagram
 
-![image](uploads/b10a3dd50ee85ac80e9a062f71d25778/image.png) 
+![image](uploads/b10a3dd50ee85ac80e9a062f71d25778/image.png)
 
 ## Entities
 
