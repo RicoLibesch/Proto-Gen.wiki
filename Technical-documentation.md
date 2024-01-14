@@ -68,6 +68,7 @@ The frontend runs in a Docker container, check out the [Contribution Guide](http
 | build | Compiles the React Components and creates a Build that can be served with the start command |
 | start | Starts the latest build |
 | dev | Starts the application in development mode |
+| e2e | runs all frontend tests |
 | lint | Lints the entire project |
 
 # Backend
