@@ -43,7 +43,7 @@
 
 [**<span dir="">dev setup</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-76/dev-setup)
 
-* <span dir="">One key component, to keep the app portable, was to containerize it via Docker. Unfortunately a lot of problems started to pop up once we tried containerizing Strapi and our missing knowledge regarding Strapi did not help with the situation. A lot of concerns and uncertainties regarding the later LDAP integration started to boil up, because there was no predefined authentication via LDAP. At some point Jonas & Aziz decided they did not want to continue working with Strapi and instead would prefer a simple express backend. The major deciding points were, that they did not have enough experience to reliably containerize Strapi and that they already were quite a big leap behind the frontend development. Another big reason was to split the Frontend and Backend up, instead of using NextJs as the Backend. This way both parts would work independently and could also be replaced that way.</span>
+* <span dir="">One key component, to keep the app portable, was to containerize it via Docker. Unfortunately a lot of problems started to pop up once we tried containerizing Strapi and our missing knowledge regarding Strapi did not help with the situation. A lot of concerns and uncertainties regarding the later LDAP integration started to boil up, because there was no predefined authentication via LDAP. At some point Jonas & Aziz suggested they did not want to continue working with Strapi and instead would prefer a simple express backend, this was approved with the rest of the team. The major deciding points were, that they did not have enough experience to reliably containerize Strapi and that they already were quite a big leap behind the frontend development. Another big reason was to split the Frontend and Backend up, instead of using NextJs as the Backend. This way both parts would work independently and could also be replaced that way.</span>
 
 <span dir="">A lot of time was spent getting used to Docker and doing research regarding Docker & Express, once it was obvious that we would not continue using Strapi</span>
 
@@ -143,6 +143,9 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 * <span dir="">Because we did not have a server from the THM yet, we decided to rent a simple server by ourselves in order to test the CI/CD</span>
   * <span dir="">We had quite some issues regarding dind (Docker in Docker)</span>
   * <span dir="">DinD had privilege issues which we were not able to resolve, instead we solved this by moving to a docker executor for the pipeline</span>
+* doing research about testing api endpoints: ended up using jest
+* adding test stage to the pipeline
+  * had issues with keeping up with the rest of the development, because a lot of time was spent getting used with jest
 
 [**<span dir="">As a user i want to read an existing protocol because i want to be up to date</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-54/As-a-user-i-want-to-read-an-existing-protocol-because-i-want-to-be-up-to-date)
 
@@ -167,8 +170,8 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 * <span dir="">When reading a protocol, the user is able to click to the next/previous protocol</span>
   * <span dir="">the buttons get disabled once there is no next/previous protocol</span>
 * <span dir="">It is possible to start the entire backend via a simple docker compose</span>
-* <span dir="">the CI/CD pipeline does run but not for the correct branch yet</span>
-  * <span dir="">all of the implemented backend tests are running</span>
+* <span dir="">the CI/CD pipeline does run but not for the correct/dev branch yet</span>
+  * <span dir="">all of the implemented backend tests are running</span>, but only in an older branch than dev
 * <span dir="">the website is fully functional on mobile devices</span>
   * <span dir="">except its header, which works, but does not change its format correctly to mobile</span>
   * <span dir="">this is not a problem right now, but in the future, when we display more than just one link in the header, this will become an issue</span>
@@ -224,6 +227,18 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 * <span dir="">Because we had to order the attendance list categories, we decided to give each category a oder-value that represents their order</span>
   * <span dir="">Now that the attendance categories are modular we had to adjust the database schema to make sure, that we do not delete previously used categories in older protocols</span>
 
+[**dev setup**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-76/dev-setup)
+
+* extended pipeline to push the build stage to the registry
+  * had major issues build docker image inside another docker container - performance was horrible
+  * was not able to resolve the issue yet
+* finished writing tests for the previous endpoints
+* Mert had quite some issues writing tests for the admin panel while the admin panel was still in development
+  * he did not manage to fully test the new admin panel endpoints by the end of the sprint
+* another issues that started to pop up was very low code coverage
+  * after some investigation, Mert discovered that he had to split up the controller & service test mocking in order to actually gain good code coverage
+  * a lot of time was spent to re-write previous tests
+
 [**<span dir="">As a user, I want to download the protocol as a pdf on the protocol view page.</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-124/As-a-user-I-want-to-download-the-protocol-as-a-pdf-on-the-protocol-view-page.)
 
 * <span dir="">We decided to render the protocols content on the client side to keep things more simple</span>
@@ -256,7 +271,7 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
   * <span dir="">the user is able to download the protocol as a PDF upon clicking on the button</span>
 * <span dir="">the attendance list is correctly displayed on the protocol view</span>
   * <span dir="">the user is not able to make changes to the attendance list</span>
-* <span dir="">the header adjust the mobile devices</span>
+* <span dir="">the header adjusts to mobile devices</span>
 
 ## **<span dir="">Metrics:</span>**
 
@@ -264,7 +279,7 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 
 ## **<span dir="">Risks and Issues:</span>**
 
-* **<span dir="">TODO</span>**
+Main issue in this sprint was testing the entire app, it became quite obvious that the test were always going to be delayed if not the same persons writing the feature also writes the tests. Because we still have not received the THM server and our next sprint is going to be the LDAP authentication
 
 # **<span dir="">Sprint 4: 05. Dec - 19. Dec 2023</span>**
 
@@ -332,6 +347,15 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 
 * <span dir="">Searched for a library/framework that is able to run in a shell for testing the frontend in the Pipeline</span>
 * <span dir="">Researched and chose Cypress and started looking things up and writing some dummy tests </span>
+* because we had so many issues with DinD we switch to kaniko (from Google), because it is optimized for building docker images inside containers
+  * this fully resolved our performance issues
+* extended the pipeline with a deploy stage
+  * we created a pair of ssh-keys
+  * public key got pushed to the deployment server
+  * private key is stored in the gitlab variables
+  * in the pipeline an alpine image is deployed and receives the private key
+  * which then fetches the repo and executes the build steps
+* Mert spent most of his time rewriting the old tests and finish testing the admin panel endpoints
 
 <span dir="">We had quite some time management issues, because this sprint heavily relied on a server that is hosted inside the THM network and only we received that a couple of days before the end of the sprint. We were only able to test the app vertically at the same day as the end of the sprint.</span>
 
@@ -354,7 +378,7 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 
 ## **<span dir="">Risks and Issues:</span>**
 
-* **<span dir="">TODO</span>**
+Main issue in this sprint was the delayed arrival of our THM server, which resulted in many a more difficult development process, because we were not able to use the deployed backend in the frontend and instead had to rely on mocking the authentication for almost the entire development process.
 
 # **<span dir="">Sprint 5:</span> 19. Dec 2023 - 16. Jan 2024**
 
