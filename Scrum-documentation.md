@@ -387,8 +387,8 @@ Main issue in this sprint was testing the entire app, it became quite obvious th
 ## **<span dir="">Metrics:</span>**
 
 * [**Burndown**](https://youtrack.mni.thm.de/agiles/122-269/123-776?chart)
-* [**Tickets**](https://youtrack.mni.thm.de/reports/issuesPerAssignee/193-40?line=user)
-* [**Time**](https://youtrack.mni.thm.de/reports/time/136-193?line=user)
+* [**Tickets**](https://youtrack.mni.thm.de/reports/issuesPerAssignee/193-42?line=user)
+* [**Time**](https://youtrack.mni.thm.de/reports/time/136-195?line=user)
 
 ## **<span dir="">Risks and Issues:</span>**
 
