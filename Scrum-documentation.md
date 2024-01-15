@@ -74,7 +74,9 @@
 
 ## **<span dir="">Metrics:</span>** 
 
-**<span dir="">TODO</span>**
+* [**Burndownchart**](https://youtrack.mni.thm.de/agiles/122-269/123-699?chart)
+* [**Tickets**](https://youtrack.mni.thm.de/reports/issuesPerAssignee/193-39?line=user)
+* [**Time**](https://youtrack.mni.thm.de/reports/time/136-192?line=user)
 
 ## **<span dir="">Issues and Risks:</span>**
 
@@ -180,7 +182,9 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 
 ## **<span dir="">Metrics:</span>** 
 
-* **<span dir="">TODO</span>**
+* [**Burndownchart**](https://youtrack.mni.thm.de/agiles/122-269/123-750?chart)
+* [**Tickets**](https://youtrack.mni.thm.de/reports/issuesPerAssignee/193-40?line=user)
+* [**Time**](https://youtrack.mni.thm.de/reports/time/136-193?line=user)
 
 ## **<span dir="">Issues and Risks:</span>**
 
@@ -281,7 +285,9 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 
 ## **<span dir="">Metrics:</span>**
 
-* **<span dir="">TODO</span>**
+* [**Burndownchart**](https://youtrack.mni.thm.de/agiles/122-269/123-761?chart)
+* [**Tickets**](https://youtrack.mni.thm.de/reports/issuesPerAssignee/193-41?line=user)
+* [**Time**](https://youtrack.mni.thm.de/reports/time/136-194?line=user)
 
 ## **<span dir="">Risks and Issues:</span>**
 
@@ -380,7 +386,9 @@ Main issue in this sprint was testing the entire app, it became quite obvious th
 
 ## **<span dir="">Metrics:</span>**
 
-* **<span dir="">TODO</span>**
+* [**Burndown**](https://youtrack.mni.thm.de/agiles/122-269/123-776?chart)
+* [**Tickets**](https://youtrack.mni.thm.de/reports/issuesPerAssignee/193-40?line=user)
+* [**Time**](https://youtrack.mni.thm.de/reports/time/136-193?line=user)
 
 ## **<span dir="">Risks and Issues:</span>**
 
@@ -461,8 +469,16 @@ The resulting sum of user story points in this sprint is: **36**
 * <span dir="">Because the Mail templates are valid HTML we ended up searching for a HTML editor in the frontend for editing the templates</span>
   * <span dir="">We found a react wrapper for </span>[<span dir="">Codemirror</span>](https://uiwjs.github.io/react-codemirror/)<span dir="">, which is a well established code editor that is modular, easy to use, lightweight and supports all of our needs</span>
 
+[**migration of old protocols**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-231/migration-of-old-protocols)
+
+* added link to old protocol side in the footer
+
 ## **<span dir="">Sprint Review:</span>**
 
 ## **<span dir="">Metrics:</span>**
+
+* [**Burndown**](https://youtrack.mni.thm.de/agiles/122-269/current?chart)
+* [**Tickets**](https://youtrack.mni.thm.de/reports/issuesPerAssignee/193-43?line=user)
+* [**Time**](https://youtrack.mni.thm.de/reports/time/136-196?line=user)
 
 ## **<span dir="">Risks and Issues:</span>**
