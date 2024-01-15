@@ -150,6 +150,8 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 [**<span dir="">As a user i want to read an existing protocol because i want to be up to date</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-54/As-a-user-i-want-to-read-an-existing-protocol-because-i-want-to-be-up-to-date)
 
 * <span dir="">Created GET /protocols/{id} endpoint, which returns the protocol with the corresponding id.</span>
+* <span dir="">Consume the API endpoint to retrieve protocol information from a database.</span>
+* <span dir="">Add Security protection against Cross-Site Scripting (XSS) in the Markdown editor. </span>[<span dir="">react-markdown</span>](https://github.com/remarkjs/react-markdown)<span dir=""> provides a function for that purpose.</span>
 
 [**<span dir="">As a user I want to see all protocols on the landing page to be able to read protocols for older meetings</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-82/As-a-user-I-want-to-see-all-protocols-on-the-landing-page-to-be-able-to-read-protocols-for-older-meetings)
 
@@ -242,7 +244,11 @@ Due to <span dir="">our more than terrific start of the project, we were unable 
 [**<span dir="">As a user, I want to download the protocol as a pdf on the protocol view page.</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-124/As-a-user-I-want-to-download-the-protocol-as-a-pdf-on-the-protocol-view-page.)
 
 * <span dir="">We decided to render the protocols content on the client side to keep things more simple</span>
-  * <span dir="">We ended up using a library called jsPDF to render html content into a pdf, which did the heavy lifting for us. We simple had to pass the element that we wanted to be rendered to jsPDF, and jsPDF did take care from that point on </span>
+  * Many different libraries were tested, we ended up using [jsPDF](https://github.com/parallax/jsPDF)<span dir=""> to render html content into a PDF. We simple had to pass the element that we wanted to be rendered to jsPDF, and jsPDF did take care from that point on </span>
+* <span dir="">There were some issues with rendering in the PDF:</span>
+  * <span dir="">Empty pages were added </span>
+  * <span dir="">content was cut off</span>
+  * <span dir="">variations in rendering across different browsers.</span>
 
 [**<span dir="">As a user i want to see important links & information at the bottom of all pages</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-163/As-a-user-i-want-to-see-important-links-information-at-the-bottom-of-all-pages)
 
