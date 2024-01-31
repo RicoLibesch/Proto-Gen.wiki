@@ -190,6 +190,7 @@ The database is a PostgreSQL database, running in a Docker container and stores 
 #### `protocol_attendances`
 
 * Contains the names of all attendees for each protocol.
+* There is no relation to the `attendance_categories` on purpose. Otherwise a check needs to be implemented to disable the deleting of categories, if they were used in a protocol. This would result in many unusable table entries.
 
 #### `protocol_topics`
 
