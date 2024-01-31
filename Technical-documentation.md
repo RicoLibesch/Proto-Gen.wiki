@@ -1,10 +1,31 @@
+# Containerization
+
+This project uses Docker to containerize the different services needed to run ProtoGen. There are two different docker-compose files for development and productive use.
+
+## docker-compose.prod.yml
+
+This file is used for the production environment and the deployment of the application.
+
+It contains the `NextJs frontend`, the `NodeJs backend` and the `postgreSQL database`.
+
+## docker-compose.yml
+
+This file is used for local development and testing.
+
+It contains the same services as the production file, but the backend is started using `nodemon` to enable changes to the running container.
+
+Additionally a local ldap server and a pgadmin instance is started and the database port is exposed to enable database management tools to access the database.
+
 # Frontend
+
 ## Technologies and programming languages used
+
 The frontend uses NextJs, which is a modern React Framework. It can be easily configured to also use TypeScript and TailwindCSS. TypeScript enables us to write type safe JavaScript and TailwindCSS is a lightweight CSS library that makes it easy to write reusable and efficient stylings.
 
 The frontend runs in a Docker container, check out the [Contribution Guide](https://git.thm.de/jayt30/proto-gen/-/wikis/Contribution-Guide) for further reference.
 
 ## Folder structure
+
 ```
 ├── 📂components		- contains reusable components
 │   ├── 📜AdminHeader.tsx	
@@ -47,8 +68,8 @@ The frontend runs in a Docker container, check out the [Contribution Guide](http
 ├── 📜postcss.config.js
 ├── 📜tailwind.config.ts	- contains custom defined tailwind variables like our color pallet
 └── 📜tsconfig.json
-
 ```
+
 ## Libraries
 
 | Name | Function |
@@ -59,7 +80,7 @@ The frontend runs in a Docker container, check out the [Contribution Guide](http
 | [jsPDF](https://www.npmjs.com/package/jspdf) | Used to render Markdown as a PDF |
 | [@mui/icons-material](https://www.npmjs.com/package/@mui/icons-material) | Library for React material icons. Used to Display material icons all over the app |
 | [react-codemirror](https://www.npmjs.com/package/react-codemirror) | react wrapper for codemirror. Is used as a HTML editor for the mail templates. |
-| [react-md-editor](https://www.npmjs.com/package/react-md-editor) | react library for a full on WYSIWYG Markdown editor. Used for writing the protocol |## Scripts
+| [react-md-editor](https://www.npmjs.com/package/react-md-editor) | react library for a full on WYSIWYG Markdown editor. Used for writing the protocol |
 
 ## Scripts
 
