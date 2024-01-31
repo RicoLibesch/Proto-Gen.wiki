@@ -1,7 +1,3 @@
-This sentence introduces the contribution guide.
-
-[[_TOC_]]
-
 # Prerequisites
 
 Before you start contributing, ensure the following prerequisites are met:
@@ -37,6 +33,16 @@ To start the project locally, follow these steps:
    ```
 
    The `-d` flag starts the services in detached mode (the background).
+
+   > :information_source: **Information:** For local development and testing, there are 5 test users set up, that can be extended if needed.
+
+| Username | Password |
+|----------|----------|
+| test01 | test |
+| test02 | test |
+| test03 | test |
+| test04 | test |
+| test05 | test |
 
 # Making Contributions
 
@@ -122,6 +128,14 @@ When working on new features or bug fixes, please create a dedicated branch usin
 
 - **Description:** A temporarily commented out line intended for linting the Node.js application. The implementation is currently disabled.
 
+#### `test-app-next`
+
+- **Description:** This job also uses the `node:alpine` Docker image and runs tests for the Next.js application.
+
+#### `doc-app-next`
+
+- **Description:** Generates the documentation for the Next.js application, similar to `doc-app-node`.
+
 #### `lint-app-next`
 
 - **Description:** Performs the linting for the Next.js application.
@@ -130,7 +144,11 @@ When working on new features or bug fixes, please create a dedicated branch usin
 
 #### `build-image-backend`
 
-- Description:\*\* This job uses the `gcr.io/kaniko-project/executor:v1.14.0-debug` Docker image to build the backend image. It requires the prior execution of the test and documentation jobs.
+- **Description:** This job uses the `gcr.io/kaniko-project/executor:v1.14.0-debug` Docker image to build the backend image. It requires the prior execution of the test and documentation jobs.
+
+#### `build-backend`
+
+- **Description:** This job compiles the TypeScript files using `tsc` and uploads the `dist` directory as artifacts for the deployment.
 
 #### `build-image-db`
 
@@ -144,7 +162,7 @@ When working on new features or bug fixes, please create a dedicated branch usin
 
 #### `deploy-stack-dev`
 
-- Description:\*\* This job is responsible for deployment in the development environment. It requires the prior execution of the build jobs for backend, database and frontend. The job executes SSH commands to update and restart the application on a development server.
+- **Description:** This job is responsible for deployment in the development environment. It requires the prior execution of the build jobs for backend, database and frontend. The job executes SSH commands to update and restart the application on a development server.
 
 ### Important notes
 
