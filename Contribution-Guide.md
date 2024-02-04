@@ -128,14 +128,6 @@ When working on new features or bug fixes, please create a dedicated branch usin
 
 - **Description:** A temporarily commented out line intended for linting the Node.js application. The implementation is currently disabled.
 
-#### `test-app-next`
-
-- **Description:** This job also uses the `node:alpine` Docker image and runs tests for the Next.js application.
-
-#### `doc-app-next`
-
-- **Description:** Generates the documentation for the Next.js application, similar to `doc-app-node`.
-
 #### `lint-app-next`
 
 - **Description:** Performs the linting for the Next.js application.
