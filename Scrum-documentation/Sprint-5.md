@@ -79,7 +79,7 @@ The resulting sum of user story points in this sprint is: **36**
 
 ## **<span dir="">Sprint Review:</span>**
 
-[Demo commit](https://git.thm.de/jayt30/proto-gen/-/commit/9cf53137f876cf1b2fd7fb461cdca74c0b2ab77f)
+[Demo commit](https://git.thm.de/jayt30/proto-gen/-/commit/9cf53137f876cf1b2fd7fb461cdca74c0b2ab77f "Merge branch 'feature/local-ldap-server' into 'dev'")
 
 * there is now an entire Email section in the admin panel
   * the user is able to set the header of the email
@@ -99,9 +99,7 @@ The resulting sum of user story points in this sprint is: **36**
 * there is now a roles section in the header
   * the admin is able to manage roles of different users
   * it was mentioned that the UX can be improved by a lot
-    * Suggested was a search bar and a more convenient design 
-
-
+    * Suggested was a search bar and a more convenient design
 * the json download button is missing an authentication header, this is probably due to some changes that happened during merging
 * there is now a link displayed in the footer of the page linking to the old protocols
 
@@ -113,4 +111,4 @@ The resulting sum of user story points in this sprint is: **36**
 
 ## **<span dir="">Risks and Issues:</span>**
 
-Every feature should be tested post Sprint finish again, to test whether or not anything broke during the merge of newly developed features. This does happen automatically for the majority of features simply because we are testing them with the CI/CD. Therefore we should be extra 
+Every feature should be tested post Sprint finish again, to test whether or not anything broke during the merge of newly developed features. Even if these features are minimal, with an automated test for the Protocol Download Button we would't have faced this issue.
