@@ -79,6 +79,32 @@ The resulting sum of user story points in this sprint is: **36**
 
 ## **<span dir="">Sprint Review:</span>**
 
+[Demo commit](https://git.thm.de/jayt30/proto-gen/-/commit/9cf53137f876cf1b2fd7fb461cdca74c0b2ab77f)
+
+* there is now an entire Email section in the admin panel
+  * the user is able to set the header of the email
+  * add/remove new Email receiver
+  * there is a full on working HTML Editor to edit the Email template
+    * it fully supports variables and is correctly sent to the email receiver list
+  * the user can disable the Email dispatch with one click
+* There is a RichText Editor for both impressum & datenschutz to set the content of the impressum
+  * everything is correctly displayed
+* When a new protocol is created a new session also starts
+  * users are able to enter a session via the link displayed in the header
+    * already logged in users do not have to enter their name
+  * newly entered users are added to the attendance list automatically
+    * users can't join twice
+  * the pilos room is displayed in the header when a session is running
+  * the session closes automatically upon leaving or finishing the protocol
+* there is now a roles section in the header
+  * the admin is able to manage roles of different users
+  * it was mentioned that the UX can be improved by a lot
+    * Suggested was a search bar and a more convenient design 
+
+
+* the json download button is missing an authentication header, this is probably due to some changes that happened during merging
+* there is now a link displayed in the footer of the page linking to the old protocols
+
 ## **<span dir="">Metrics:</span>**
 
 * [**Burndown**](https://youtrack.mni.thm.de/agiles/122-269/current?chart)
@@ -86,3 +112,5 @@ The resulting sum of user story points in this sprint is: **36**
 * [**Time**](https://youtrack.mni.thm.de/reports/time/136-196?line=user)
 
 ## **<span dir="">Risks and Issues:</span>**
+
+Every feature should be tested post Sprint finish again, to test whether or not anything broke during the merge of newly developed features. This does happen automatically for the majority of features simply because we are testing them with the CI/CD. Therefore we should be extra 
