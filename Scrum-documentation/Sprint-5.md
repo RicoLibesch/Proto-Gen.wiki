@@ -26,6 +26,8 @@ The resulting sum of user story points in this sprint is: **36**
 [**<span dir="">user roles</span>**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-230/user-roles)
 
 * <span dir="">added user roles in the backend. There are only two roles: Admin & Recorder.</span>
+  * Therefore the roles are booleans inside the user object. 
+  * If there would be more roles, they should be displayed differently, because it would get messy. But since we only have 2 roles, the display as boolean is presentably.
 * <span dir="">extended middleware to take into account whether the user is an Admin or a Recorder</span>
 * <span dir="">added GET /users?pageSize={size}&page={page}&id={id} - to search for users</span>
 * <span dir="">added DEL/GET /users/{userId}role/{roleId}/ - for updating the user roles</span>
