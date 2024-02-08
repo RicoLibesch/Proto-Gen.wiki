@@ -18,7 +18,7 @@ This sprint is meant as a preparation for the upcoming actual sprints. The goal 
 
 These stories should make the kick of to the actual sprint 1 easy and comfortable and match the requirements set by the course.
 
-## **Stanups:**
+## **Stand ups:**
 
 We only managed to meet twice, because the review of this meeting was already set for the next Tuesday and we only had half a week (Thursday - Tuesday) to finish the sprint.
 
@@ -66,5 +66,5 @@ We showed our artifacts created during the sprint 0 and to say the least our tut
 
 * it was suggested that we make the application as modular and customizable as possible so that others can use the same application for their generator as well and just have to configure it
 * possible features
-  *  ChatGPT to summarize a protocol
+  * ChatGPT to summarize a protocol
   * a user page for the individual users
