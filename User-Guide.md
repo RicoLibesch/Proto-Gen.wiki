@@ -51,7 +51,7 @@ To manually add a new attendee:
 
 1. Click on the `+` symbol under "Ausstehend".
 2. Enter the **full name of the attendee** in the text field.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Subsequently, use the drag-and-drop function to **move the attendee** into the **respective role**.
 
 > :information_source:️ **Information:** Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
@@ -83,7 +83,7 @@ The admin panel allows to manage various settings, such as the displayed logo, t
 ![image](uploads/0e2a9a4a79fa33d28748dff1bf24164b/image.png)
 
 1. Click on **Wähle eine Datei** (1).
-2. A window will then open in which you can **select a \*.png file** of your choice. Select the **file** and **click on the `Open` button**.
+2. A window will then open in which you can **select a .png file** of your choice. Select the **file** and **click on the `Open` button**.
 3. To upload the logo, click on the `Hochladen` button (2).
 
 ### 3.1.2 Protocol Template
@@ -98,7 +98,7 @@ To create a new protocol template:
 
 1. Press the `+` symbol (3).
 2. Enter the **name for your template**.
-3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
+3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Click on **your template** in the protocol template list (2) to **select** it.
 5. Fill it out using Markdown in the **left window** (4).
 6. Press the `Speichern` button (6) to **save the template**.
@@ -125,15 +125,15 @@ To add a new recipient:
 
 1. Click on the `+` symbol under "E-Mail Liste".
 2. Enter the full e-mail of the receiver in the text field.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Press the `Speichern` button (7) to **save the changes**.
 
 #### 3.1.3.2 E-Mail Subject and Body
 
 To change the email subject and body:
 
-1. Passe deinen Betreff (4) unter der Verwendung der Variablen an.
-2. Passe den Inhalt (5) unter der Verwendung der Variablen an.
+1. Customize your subject (4) using the variables.
+2. Customize the content (5) using the variables.
 3. Press the `Speichern` button (7) to **save the changes**.
 
 #### 3.1.3.3 List of Available Variables
@@ -153,18 +153,17 @@ Usage:
 
 ### 3.1.4 Permission Management
 
-:warning:️ `\[Screenshot_Placeholder\](Shows the permission management section)`
+![image](uploads/c8ba5c8ff7dcf643e4c7f23b23ed8c9d/image.png)
 
 In the Permissions section, you can designate administrators and recorders. Administrators have full access to the Admin Panel, while recordershave the ability to write protocols using their accounts.
 
 To designate new administrators or recorders:
 
-1. Press the `+` symbol in the **respective section**.
-2. Enter the **user identifier**.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
-4. Press the "Save" button **under the designated roles**.
+1. In the first section (1), all users who have **already registered** on the site are **displayed**.
+2. In the second section (2) you can **search for users**. This works with both the **user ID and the name**.
+3. Under "Details" on the right-hand side, it is possible to **grant the user administration rights** under point (3) and **recorder rights** under point (4).
 
-> :warning:️ **Important:** If you have entered **multiple roles**, you **need to save under each respective role**. Saving under one role is **not sufficient**.
+> :warning: **Important:** No further action is required. When the checkbox is activated, the rights are updated immediately.
 
 ### 3.1.5 Legal
 
@@ -201,6 +200,6 @@ Furthermore, you can link your social media channels.
 
 1. Click on the `+` symbol (6).
 2. Enter the **full name** of the **role** in the text field.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
 4. Subsequently, use the drag-and-drop function to **move the order of roles**.
 5. Press the `Speichern` button (8) to **save the attendance list**.
