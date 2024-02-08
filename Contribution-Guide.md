@@ -34,7 +34,7 @@ To start the project locally, follow these steps:
 
    The `-d` flag starts the services in detached mode (the background).
 
-   > :information_source: **Information:** For local development and testing, there are 5 test users set up, that can be extended if needed.
+   > :information_source: **Information:** For local development and testing, there are 5 test users set up, that can be extended if needed. To use the local ldap server, make sure to set the `LDAP_URL` variable to `ldap://protogen_ldap:1389`. The Base- and Bind-DN should remain the same like for productive use.
 
 | Username | Password |
 |----------|----------|
