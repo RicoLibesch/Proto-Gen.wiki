@@ -173,7 +173,7 @@ The database is a PostgreSQL database, running in a Docker container and stores 
 
 #### `logo`
 
-* Contains the header logo stored as a base64-decoded image.
+* Contains the header logo stored as a base64-decoded image stored as a bytestring.
 
 #### `mail_dispatch_settings`
 
