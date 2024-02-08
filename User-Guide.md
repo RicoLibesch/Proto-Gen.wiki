@@ -161,7 +161,7 @@ To designate new administrators or recorders:
 
 1. In the first section (1), all users who have **already registered** on the site are **displayed**.
 2. In the second section (2) you can **search for users**. This works with both the **user ID and the name**.
-3. Under "Details" on the right-hand side, it is possible to **grant the user administration rights** under point (3) and **recorder rights** under point (4).
+3. Under "Details" on the right-hand side, it is possible to **grant the user administration rights** under point (3) and **recorder rights** under point (4) by pressing on the :white_check_mark: checkmark.
 
 > :warning: **Important:** No further action is required. When the checkbox is activated, the rights are updated immediately.
 
