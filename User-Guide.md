@@ -18,7 +18,7 @@ The protocol overview is designed to **display protocols**. It indicates the **t
 
 In the **protocol view**, an **attendance list** and the **corresponding protocol** are displayed.
 
-:warning:️ `[Screenshot_Placeholder](Displays items described below.)`
+![image](uploads/a00c2967f59b52c90a5cbcc0ee5e0aac/image.png)
 
 - **Type of protocol** (1)
 - **Timeframe** during which the protocol was drafted. (2)
@@ -29,7 +29,17 @@ In the **protocol view**, an **attendance list** and the **corresponding protoco
 
 ## 1.3 Join Protocol
 
-:warning:️ `TODO`
+![image](uploads/2a9d839d11c6dce3d2e81c73c2219587/image.png)
+
+There is an option to **join the protocol** by scanning the QR code.
+
+1. **Scan** the QR-Code.
+2. If you are logged in, your name will be **transferred automatically**.
+3. Otherwise you can enter your name as in the picture above and press `Beitreten`.
+
+You can also call up the "Beitreten" area via the navigation bar to access the protocol.
+
+![image](uploads/cad98778ef73a94910d49a2bbc731a2e/image.png)
 
 # 2 Recorder
 
@@ -41,7 +51,7 @@ To manually add a new attendee:
 
 1. Click on the `+` symbol under "Ausstehend".
 2. Enter the **full name of the attendee** in the text field.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
 4. Subsequently, use the drag-and-drop function to **move the attendee** into the **respective role**.
 
 > :information_source:️ **Information:** Section 3.1.6.3 of the administration explains how the roles in the attendance list can be customized.
@@ -50,14 +60,15 @@ To manually add a new attendee:
 
 To create a **new protocol**:
 
-:warning:️ `[Screenshot_Placeholder](Displays all components on the protocol creation page.)`
+![image](uploads/558b6c2121796ca4b9781661c91205a8/image.png)
 
 1. Select the correct **protocol type** (1).
-2. The **protocol is written** on the left side (5) and displayed in Markdown on the right side (6).
-3. Under point (4) in the illustration there is a **toolbar** with which you can insert **Markdown components** into the protocol.
-4. Under point (7)
- in the illustration, you can **adjust the size** of the editor as required.
-5. To **save the protocol**, click on the `Fertigstellen` button.
+2. Under point (2), the recorder can **manually add** the attendees and assign them to their roles.
+3. Under point (3), the visitors to the meeting can **enter themselves as present**.
+4. The **protocol is written** on the left side (5) and displayed in Markdown on the right side (6).
+5. Under point (4) in the illustration there is a **toolbar** with which you can insert **Markdown components** into the protocol.
+6. Under point (7) in the illustration, you can **adjust the size** of the editor as required.
+7. To **save the protocol**, click on the `Fertigstellen` button.
 
 # 3 Administration
 
@@ -87,7 +98,7 @@ To create a new protocol template:
 
 1. Press the `+` symbol (3).
 2. Enter the **name for your template**.
-3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+3. **Confirm** with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
 4. Click on **your template** in the protocol template list (2) to **select** it.
 5. Fill it out using Markdown in the **left window** (4).
 6. Press the `Speichern` button (6) to **save the template**.
@@ -114,7 +125,7 @@ To add a new recipient:
 
 1. Click on the `+` symbol under "E-Mail Liste".
 2. Enter the full e-mail of the receiver in the text field.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
 4. Press the `Speichern` button (7) to **save the changes**.
 
 #### 3.1.3.2 E-Mail Subject and Body
@@ -142,7 +153,7 @@ Usage:
 
 ### 3.1.4 Permission Management
 
-:warning:️ `[Screenshot_Placeholder](Shows the permission management section)`
+:warning:️ `\[Screenshot_Placeholder\](Shows the permission management section)`
 
 In the Permissions section, you can designate administrators and recorders. Administrators have full access to the Admin Panel, while recordershave the ability to write protocols using their accounts.
 
@@ -150,7 +161,7 @@ To designate new administrators or recorders:
 
 1. Press the `+` symbol in the **respective section**.
 2. Enter the **user identifier**.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
 4. Press the "Save" button **under the designated roles**.
 
 > :warning:️ **Important:** If you have entered **multiple roles**, you **need to save under each respective role**. Saving under one role is **not sufficient**.
@@ -190,6 +201,6 @@ Furthermore, you can link your social media channels.
 
 1. Click on the `+` symbol (6).
 2. Enter the **full name** of the **role** in the text field.
-3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `[ENTER]` key.
+3. Confirm with the :white_check_mark: symbol in the textbox or by pressing the `\[ENTER\]` key.
 4. Subsequently, use the drag-and-drop function to **move the order of roles**.
 5. Press the `Speichern` button (8) to **save the attendance list**.
