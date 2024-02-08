@@ -39,7 +39,14 @@
 * <span dir="">We had some troubles deciding on how to store the logo in the database, we ended up storing a base64 representation of the image</span>
   * <span dir="">which resulted in some problems, because the images are usually pretty big (compared to JSON objects) we had to adjust the request body size in the backend and transform the data first into bytes, before storing them in the database as they are too big for VARCHARS</span>
 * <span dir="">Because we had to order the attendance list categories, we decided to give each category a oder-value that represents their order</span>
-  * <span dir="">Now that the attendance categories are modular we had to adjust the database schema to make sure, that we do not delete previously used categories in older protocols</span>
+  * <span dir="">Now that the attendance categories are modular we had to adjust the database schema to make sure, that we do not delete previously used categories in older protocols</span>.
+    * Therefore the categories inside a protocol get stored as strings, instead of a reference to a protocol_type id.
+* Since the email receiver are just email adresses without further information or attributes, we only implemented a GET endpoint, to receive all mail receiver and a PUT endpoint to update the entire list.
+  * Normally there are just two to five email receiver, so there won't be too much overhead of updating the whole list and it enables a nicer workflow for the Administrator who is updating the receiver list.
+  * In the backend, there are several checks including a check for valid mail adresses.
+  * Furthermore we start a transaction before updating the receiver list in the database.
+    * the current list gets deleted and the new mail adresses get inserted afterwards.
+    * If an error occurs while inserting, the whole transaction is rolled back. Because of this we don't need to store the old receiver list in case an error occurs while updating the receivers. 
 
 [**dev setup**](https://youtrack.mni.thm.de/issue/SWTPIIWS2023G1-76/dev-setup)
 
