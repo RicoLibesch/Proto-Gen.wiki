@@ -10,7 +10,7 @@ This section is for users who want to **view the protocols**.
 
 ## 1.1 Protocol Overview
 
-:warning:️ `[Screenshot_Placeholder] (Displays the overview page of all protocols)`
+![image](uploads/798bcad820d33f8a14203ef61e09f427/image.png)
 
 The protocol overview is designed to **display protocols**. It indicates the **type of protocol** and the **topics** discussed in each session. By clicking on the **grid panel**, you can access the respective protocol.
 
@@ -31,9 +31,9 @@ In the **protocol view**, an **attendance list** and the **corresponding protoco
 
 :warning:️ `TODO`
 
-# 2 Scribe
+# 2 Recorder
 
-This section is relevant for the **scribe**. It explains the functionality of the **attendance list** and the **Markdown editor** used for composing the protocol. To use Markdown effectively, it is **recommended** to familiarize yourself with the following Markdown guide: Markdown Guide Cheat Sheet.
+This section is relevant for the **recorder**. It explains the functionality of the **attendance list** and the **Markdown editor** used for composing the protocol. To use Markdown effectively, it is **recommended** to familiarize yourself with the following Markdown guide: Markdown Guide Cheat Sheet.
 
 ## 2.1 Attendance List
 
@@ -144,9 +144,9 @@ Usage:
 
 :warning:️ `[Screenshot_Placeholder](Shows the permission management section)`
 
-In the Permissions section, you can designate administrators and scribes. Administrators have full access to the Admin Panel, while scribes have the ability to write protocols using their accounts.
+In the Permissions section, you can designate administrators and recorders. Administrators have full access to the Admin Panel, while recordershave the ability to write protocols using their accounts.
 
-To designate new administrators or scribes:
+To designate new administrators or recorders:
 
 1. Press the `+` symbol in the **respective section**.
 2. Enter the **user identifier**.
